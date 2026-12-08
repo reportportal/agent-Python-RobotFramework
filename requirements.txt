@@ -1,2 +1,2 @@
 # Basic dependencies
-reportportal-client==5.7.12
+reportportal-client==5.8.0

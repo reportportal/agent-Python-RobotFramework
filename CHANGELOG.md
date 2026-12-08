@@ -1,5 +1,9 @@
 # Changelog
 ## [Unreleased]
+### Changed
+- Client version updated to [5.8.0](https://github.com/reportportal/client-Python/releases/tag/5.8.0), by @jannek76
+### Removed
+- `Python 3.9` support, by @jannek76
 
 ## [5.7.3]
 ### Added
