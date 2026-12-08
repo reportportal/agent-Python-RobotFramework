@@ -5,3 +5,4 @@ pytest-cov==7.1.0
 robotframework-datadriver==1.11.2
 black==24.10.0
 isort==6.1.0
+tzdata==2026.6
